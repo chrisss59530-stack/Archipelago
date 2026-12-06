@@ -3,7 +3,7 @@
 ## Requirements
 
 - 7 Days to Die 3.4.0 (b10), Steam for Windows.
-- Archipelago Survival client. See the [public source and build instructions](https://github.com/chrisss59530-stack/Archipelago-Survival); a public binary release is pending audio redistribution review.
+- Archipelago Survival client from the project's release package.
 - Archipelago 0.6.8 and the matching sdtd.apworld on the generator's computer only.
 
 ## Installation
@@ -22,3 +22,5 @@ do not manually replay it without reviewing the save and journal.
 
 The generator uses the supplied YAML and APWorld. Upload the generated archive to the official host, or host locally.
 The player does not need the generator. Use the current room port if it changes.
+
+Use `ws://` for a non-TLS server and `wss://` for a secure server. Enter the room port separately. A bare remote hostname defaults to WSS, and a bare loopback address to WS. The optional airdrop count requires both enabled native airdrops and a matching protocol-4 client.
